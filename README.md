@@ -100,13 +100,13 @@ https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/Node_detec
 
 ## GeoData 镜像
 
-- GeoIP 数据库改用 sooyaaabo/Loon 每日更新的镜像（二进制文件无法通过当前工具推送到本仓库）
-- IP-ASN 数据库同上
+- GeoIP 数据库改用上游 Masaiki/GeoIP2-CN 的原始地址（二进制文件无法通过当前工具推送到本仓库）
+- IP-ASN 数据库改用上游 P3TERX/GeoLite.mmdb 的原始地址
 
 [General] 中对应设置：
 
 ```ini
-geoip-url = https://raw.githubusercontent.com/sooyaaabo/Loon/main/GeoData/Country-Masaiki.mmdb
-ipasn-url = https://raw.githubusercontent.com/sooyaaabo/Loon/main/GeoData/GeoLite2-ASN-P3TERX.mmdb
+geoip-url = https://raw.githubusercontent.com/Masaiki/GeoIP2-CN/release/Country.mmdb
+ipasn-url = https://github.com/P3TERX/GeoLite.mmdb/releases/latest/download/GeoLite2-ASN.mmdb
 resource-parser = https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/scripts/sub-store-parser.loon.min.js
 ```
