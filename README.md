@@ -97,3 +97,16 @@ https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/iRingo.Wea
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/Prevent_DNS_Leaks.lpx, policy=兜底策略, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/Node_detection_tool.lpx, enabled=true
 ```
+
+## GeoData 镜像
+
+- GeoIP 数据库改用 sooyaaabo/Loon 每日更新的镜像（二进制文件无法通过当前工具推送到本仓库）
+- IP-ASN 数据库同上
+
+[General] 中对应设置：
+
+```ini
+geoip-url = https://raw.githubusercontent.com/sooyaaabo/Loon/main/GeoData/Country-Masaiki.mmdb
+ipasn-url = https://raw.githubusercontent.com/sooyaaabo/Loon/main/GeoData/GeoLite2-ASN-P3TERX.mmdb
+resource-parser = https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/scripts/sub-store-parser.loon.min.js
+```
