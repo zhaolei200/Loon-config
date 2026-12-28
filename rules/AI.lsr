@@ -1,6 +1,6 @@
 # Mirrored from https://kelee.one/Tool/Loon/Lsr/AI.lsr
 # Tag: AI  Policy in profile: OpenAI
-# Exported from Loon cached rules on 2026-12-28, 241 rules
+# Exported from Loon cached rules on 2026-12-28, 239 rules
 AND,((DOMAIN-KEYWORD, chatgpt-async-webps-prod-), (DOMAIN-SUFFIX, webpubsub.azure.com))
 AND,((DOMAIN-KEYWORD, openaicom-api-), (DOMAIN-SUFFIX, azurefd.net))
 DOMAIN,chatgpt.livekit.cloud
@@ -55,8 +55,6 @@ DOMAIN-SUFFIX,antigravity-unleash.goog
 DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
 AND,((DOMAIN-KEYWORD, antigravity-auto-updater-), (DOMAIN-SUFFIX, run.app))
-IP-CIDR,160.79.104.0/23,no-resolve
-IP-CIDR6,2607:6bc0::/48,no-resolve
 DOMAIN-SUFFIX,grazie.ai
 DOMAIN-SUFFIX,grazie.aws.intellij.net
 DOMAIN-SUFFIX,jetbrains.ai

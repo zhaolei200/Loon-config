@@ -18,8 +18,8 @@ Exported from Loon's cached rules on 2026-12-28.
 | Tencent.lsr | 2523 | China | https://rule.kelee.one/Loon/Tencent.lsr |
 | Telegram.lsr | 40 | Telegram | https://rule.kelee.one/Loon/Telegram.lsr |
 | 12306.lsr | 15 | China | https://rule.kelee.one/Loon/12306.lsr |
-| AI.lsr | 241 | OpenAI | https://kelee.one/Tool/Loon/Lsr/AI.lsr |
-| muse.lsr | 4 | OpenAI | split out from AI.lsr |
+| AI.lsr | 239 | OpenAI | https://kelee.one/Tool/Loon/Lsr/AI.lsr |
+| muse.lsr | 27 | OpenAI | split out from AI.lsr |
 | LAN_SPLITTER.lsr | 9 | China | https://kelee.one/Tool/Loon/Lsr/LAN_SPLITTER.lsr |
 | REGION_SPLITTER.lsr | 1 | China | https://kelee.one/Tool/Loon/Lsr/REGION_SPLITTER.lsr |
 
