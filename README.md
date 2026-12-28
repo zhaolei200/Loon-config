@@ -18,7 +18,8 @@ Exported from Loon's cached rules on 2026-12-28.
 | Tencent.lsr | 2523 | China | https://rule.kelee.one/Loon/Tencent.lsr |
 | Telegram.lsr | 40 | Telegram | https://rule.kelee.one/Loon/Telegram.lsr |
 | 12306.lsr | 15 | China | https://rule.kelee.one/Loon/12306.lsr |
-| AI.lsr | 245 | OpenAI | https://kelee.one/Tool/Loon/Lsr/AI.lsr |
+| AI.lsr | 241 | OpenAI | https://kelee.one/Tool/Loon/Lsr/AI.lsr |
+| muse.lsr | 4 | OpenAI | split out from AI.lsr |
 | LAN_SPLITTER.lsr | 9 | China | https://kelee.one/Tool/Loon/Lsr/LAN_SPLITTER.lsr |
 | REGION_SPLITTER.lsr | 1 | China | https://kelee.one/Tool/Loon/Lsr/REGION_SPLITTER.lsr |
 
@@ -41,6 +42,7 @@ https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/Tencent.lsr,
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/Telegram.lsr, policy=Telegram, tag=Telegram.lsr, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/12306.lsr, policy=China, tag=12306.lsr, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/AI.lsr, policy=OpenAI, tag=AI, enabled=true
+https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/muse.lsr, policy=OpenAI, tag=muse, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/LAN_SPLITTER.lsr, policy=China, tag=LAN, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/REGION_SPLITTER.lsr, policy=China, tag=CN REGION, enabled=true
 ```

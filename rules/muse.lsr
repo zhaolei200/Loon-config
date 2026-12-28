@@ -1,0 +1,5 @@
+# Claude rules split out from AI.lsr on 2026-12-28
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudeusercontent.com
