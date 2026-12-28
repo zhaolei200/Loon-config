@@ -1,0 +1,11 @@
+#!name=12306去广告@ddgksf2013
+#!desc=应用净化
+#!icon=https://github.com/Toperlock/Quantumult/raw/main/icon/Doraemon/Doraemon-1095.png
+#!tag=ddgksf2013
+
+[Script]
+request if ${url} ~= /^https?:\/\/ad\.12306\.cn\/ad\/ser\/getAdList/i then script("https://github.com/ddgksf2013/Scripts/raw/master/12306.js") with tag="12306", timeout=60, requires_body=true
+
+[MITM]
+hostname = ad.12306.cn
+
