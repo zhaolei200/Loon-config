@@ -133,5 +133,5 @@ Settings verified on 2026-12-28, worth keeping when rebuilding the profile:
 - `DIRECT` sits last in the 全球手动 group, so a stray tap does not send its traffic direct; check the group's selected region after editing the group definition.
 - Taiwan and Singapore latency groups match the others: speed-test URL `http://1.0.0.1`, 60s interval, tolerance 50.
 - The redundant local rule `IP-CIDR,198.18.0.1/16,DIRECT` was removed (covered by `198.18.0.0/15`).
-- Dedicated `Muse` policy group (added 2026-12-29): options 美国时延优选 (default), 日本时延优选, 新加坡时延优选, with the Muse icon above; `Muse.lsr` points at this group, not OpenAI, so Muse traffic can switch region independently.
+- Dedicated `Muse` policy group (added 2026-12-29): options 香港时延优选, 美国时延优选, 新加坡时延优选 (as currently set in Loon, 2026-12-29), with the Muse icon above; `Muse.lsr` points at this group, not OpenAI, so Muse traffic can switch region independently.
 - 保留请求记录 (retain request records) is on and packet capture is off, so a future splash-ad or interface problem can be diagnosed from request records without enabling capture.
