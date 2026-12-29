@@ -51,19 +51,16 @@ https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/REGION_SPLIT
 
 Mirrored on 2026-12-28. Plugins that were installed through Script Hub conversion were converted locally with Script Hub's Rewrite-Parser and mirrored as ready-to-install files in `plugins/converted/` (upstream sources in `plugins/upstream/`).
 
-Current state (2026-12-28 evening): 15 plugins are installed. The BiliBili ads, 12306 ads and Q-Search plugins were removed from Loon, so their mirrored files below are backup only and are not in the `[Plugin]` block. Q-Search's converted output also fails current Loon validation. The Loon subscription parser still uses Sub-Store's official address, because installing the mirrored copy failed with a 302 resource-download error; the mirrored `Loon-parser.plugin` and its script are kept as backup. The other 14 installed plugins load from this repository.
+Current state (2026-12-28 evening): 15 plugins are installed. The BiliBili ads, 12306 ads and Q-Search plugins were removed from Loon and their mirrored backup files were deleted from this repository on 2026-12-29. The Loon subscription parser still uses Sub-Store's official address, because installing the mirrored copy failed with a 302 resource-download error; the mirrored `Loon-parser.plugin` and its script are kept as backup. The other 14 installed plugins load from this repository.
 
 | File | Upstream source |
 | --- | --- |
-| BiliBiliAds.conf (via Script Hub) | https://ddgksf2013.top/rewrite/BiliBiliAds.conf |
 | GoofishAds.conf (via Script Hub) | https://raw.githubusercontent.com/ddgksf2013/Rewrite/refs/heads/master/AdBlock/GoofishAds.conf |
 | hgdj.lpx | https://raw.githubusercontent.com/Tartarus2014/Loon-Script/refs/heads/master/Plugin/Block/hgdj.lpx |
 | Applet.conf (via Script Hub) | https://raw.githubusercontent.com/ddgksf2013/Rewrite/refs/heads/master/AdBlock/Applet.conf |
-| 12306.js (via Script Hub) | https://raw.githubusercontent.com/ddgksf2013/Scripts/master/12306.js |
 | XiaoHongShuAds.conf (via Script Hub) | https://ddgksf2013.top/rewrite/XiaoHongShuAds.conf |
 | StartUpAds.conf (via Script Hub) | https://ddgksf2013.top/rewrite/StartUpAds.conf |
 | XiaoHongShuBlockVideo.conf (via Script Hub) | https://ddgksf2013.top/rewrite/XiaoHongShuBlockVideo.conf |
-| Q-Search.conf (via Script Hub) | https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/Html/Q-Search.conf |
 | UnblockURLinWeChat.conf (via Script Hub) | https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/Function/UnblockURLinWeChat.conf |
 | ScriptHub.Loon.plugin | https://ddgksf2013.top/module/ScriptHub.Loon.plugin |
 | script-hub.loon.plugin | https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/modules/script-hub.loon.plugin |
