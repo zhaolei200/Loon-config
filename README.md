@@ -49,7 +49,9 @@ https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/REGION_SPLIT
 
 ## Plugins
 
-Mirrored on 2026-12-28. Plugins that were installed through Script Hub conversion were converted locally with Script Hub's Rewrite-Parser and mirrored as ready-to-install files in `plugins/converted/` (upstream sources in `plugins/upstream/`), except Q-Search, whose converted output fails current Loon validation and stays on its Script Hub URL. Script files referenced inside plugins still load from their original hosts.
+Mirrored on 2026-12-28. Plugins that were installed through Script Hub conversion were converted locally with Script Hub's Rewrite-Parser and mirrored as ready-to-install files in `plugins/converted/` (upstream sources in `plugins/upstream/`).
+
+Current state (2026-12-28 evening): 15 plugins are installed. The BiliBili ads, 12306 ads and Q-Search plugins were removed from Loon, so their mirrored files below are backup only and are not in the `[Plugin]` block. Q-Search's converted output also fails current Loon validation. The Loon subscription parser still uses Sub-Store's official address, because installing the mirrored copy failed with a 302 resource-download error; the mirrored `Loon-parser.plugin` and its script are kept as backup. The other 14 installed plugins load from this repository.
 
 | File | Upstream source |
 | --- | --- |
@@ -78,19 +80,16 @@ Replace the `[Plugin]` section with:
 
 ```ini
 [Plugin]
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/BiliBiliAds.lpx, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/GoofishAds.lpx, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/hgdj.lpx, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/Applet.lpx, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/12306.lpx, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/XiaoHongShuAds.lpx, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/StartUpAds.lpx, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/XiaoHongShuBlockVideo.lpx, enabled=true
-http://script.hub/file/_start_/https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/upstream/Q-Search.conf/_end_/Q-Search.sgmodule?type=qx-rewrite&n=Safari%E8%B6%85%E7%BA%A7%E6%90%9C%E7%B4%A2%E5%8A%9F%E8%83%BD%E5%A2%9E%E5%BC%BA%40ddgksf2013+%E7%BF%BB%E8%AF%91%C2%B7%E7%A4%BE%E5%8C%BA%C2%B7%E8%B4%AD%E7%89%A9%C2%B7%E6%8D%A2%E5%8C%BA%C2%B7%E8%A7%86%E9%A2%91%C2%B7%E5%BC%95%E6%93%8E&headers=User-Agent:surge&del=true&jqEnabled=true&target=loon-plugin&category=ddgksf2013, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/UnblockURLinWeChat.lpx, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/ScriptHub.Loon.plugin, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/script-hub.loon.plugin, policy=兜底策略, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/Loon-parser.plugin, enabled=true
+https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Loon-parser.plugin, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/boxjs.rewrite.loon.plugin, policy=兜底策略, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/iRingo.MapKit.Rewrite.lpx, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/iRingo.WeatherKit.Rewrite.lpx, enabled=true
@@ -110,3 +109,19 @@ geoip-url = https://raw.githubusercontent.com/Masaiki/GeoIP2-CN/release/Country.
 ipasn-url = https://github.com/P3TERX/GeoLite.mmdb/releases/latest/download/GeoLite2-ASN.mmdb
 resource-parser = https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/scripts/sub-store-parser.loon.min.js
 ```
+
+## Policy group icons
+
+All 16 policy-group icons load from forks under this account, so an upstream deletion does not break them:
+
+- 15 hand-painted icons: `https://raw.githubusercontent.com/zhaolei200/Hand-Painted-icon/...` (fork of Semporia/Hand-Painted-icon)
+- OpenAI icon: `https://raw.githubusercontent.com/zhaolei200/pxy-icon/...` (fork of gfw-list/pxy-icon)
+
+## Restore notes
+
+Settings verified on 2026-12-28, worth keeping when rebuilding the profile:
+
+- Both node subscriptions use `skip-cert-verify=false`; refresh each subscription once after changing this to confirm nodes still load.
+- `DIRECT` sits last in the 全球手动 group, so a stray tap does not send its traffic direct; check the group's selected region after editing the group definition.
+- Taiwan and Singapore latency groups match the others: speed-test URL `http://1.0.0.1`, 60s interval, tolerance 50.
+- The redundant local rule `IP-CIDR,198.18.0.1/16,DIRECT` was removed (covered by `198.18.0.0/15`).
