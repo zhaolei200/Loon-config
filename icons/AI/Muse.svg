@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <rect x="4" y="4" width="100" height="100" rx="18" ry="18" fill="#D97757" stroke="#111111" stroke-width="4.5"/>
+  <g stroke="#111111" stroke-width="11" stroke-linecap="round"><line x1="54" y1="54" x2="54.0" y2="22.0"/>
+<line x1="54" y1="54" x2="72.4" y2="35.6"/>
+<line x1="54" y1="54" x2="86.0" y2="54.0"/>
+<line x1="54" y1="54" x2="72.4" y2="72.4"/>
+<line x1="54" y1="54" x2="54.0" y2="86.0"/>
+<line x1="54" y1="54" x2="35.6" y2="72.4"/>
+<line x1="54" y1="54" x2="22.0" y2="54.0"/>
+<line x1="54" y1="54" x2="35.6" y2="35.6"/>
+</g>
+  <g stroke="#FFF7ED" stroke-width="7" stroke-linecap="round"><line x1="54" y1="54" x2="54.0" y2="22.0"/>
+<line x1="54" y1="54" x2="72.4" y2="35.6"/>
+<line x1="54" y1="54" x2="86.0" y2="54.0"/>
+<line x1="54" y1="54" x2="72.4" y2="72.4"/>
+<line x1="54" y1="54" x2="54.0" y2="86.0"/>
+<line x1="54" y1="54" x2="35.6" y2="72.4"/>
+<line x1="54" y1="54" x2="22.0" y2="54.0"/>
+<line x1="54" y1="54" x2="35.6" y2="35.6"/>
+</g>
+  <circle cx="54" cy="54" r="6.5" fill="#FFF7ED" stroke="#111111" stroke-width="2.5"/>
+</svg>
