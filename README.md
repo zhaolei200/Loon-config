@@ -19,7 +19,7 @@ Exported from Loon's cached rules on 2026-12-28.
 | Telegram.lsr | 40 | Telegram | https://rule.kelee.one/Loon/Telegram.lsr |
 | 12306.lsr | 15 | China | https://rule.kelee.one/Loon/12306.lsr |
 | AI.lsr | 239 | OpenAI | https://kelee.one/Tool/Loon/Lsr/AI.lsr |
-| Muse.lsr | 27 | OpenAI | split out from AI.lsr |
+| Muse.lsr | 27 | Muse | split out from AI.lsr; dedicated policy group since 2026-12-29 |
 | LAN_SPLITTER.lsr | 9 | China | https://kelee.one/Tool/Loon/Lsr/LAN_SPLITTER.lsr |
 | REGION_SPLITTER.lsr | 1 | China | https://kelee.one/Tool/Loon/Lsr/REGION_SPLITTER.lsr |
 
@@ -42,7 +42,7 @@ https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/Tencent.lsr,
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/Telegram.lsr, policy=Telegram, tag=Telegram.lsr, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/12306.lsr, policy=China, tag=12306.lsr, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/AI.lsr, policy=OpenAI, tag=AI, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/Muse.lsr, policy=OpenAI, tag=Muse, enabled=true
+https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/Muse.lsr, policy=Muse, tag=Muse, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/LAN_SPLITTER.lsr, policy=China, tag=LAN, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/REGION_SPLITTER.lsr, policy=China, tag=CN REGION, enabled=true
 ```
@@ -52,6 +52,8 @@ https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/REGION_SPLIT
 Mirrored on 2026-12-28. Plugins that were installed through Script Hub conversion were converted locally with Script Hub's Rewrite-Parser and mirrored as ready-to-install files in `plugins/converted/` (upstream sources in `plugins/upstream/`).
 
 Current state (2026-12-28 evening): 15 plugins are installed. The BiliBili ads, 12306 ads and Q-Search plugins were removed from Loon and their mirrored backup files were deleted from this repository on 2026-12-29. The Loon subscription parser still uses Sub-Store's official address, because installing the mirrored copy failed with a 302 resource-download error; the mirrored `Loon-parser.plugin` and its script are kept as backup. The other 14 installed plugins load from this repository.
+
+Local patch (2026-12-29): `plugins/converted/StartUpAds.lpx` adds splash-ad blocking the upstream file lacked — JD `api.m.jd.com/client.action?functionId=(start|queryMaterialAdverts)` and Taobao `acs.m.taobao.com/gw/mtop.taobao.wireless.home.splash`, both rejected. Re-apply these two rules if the plugin is ever re-converted from upstream. A cached splash may still show once after updating; force-quit and reopen the app to confirm.
 
 | File | Upstream source |
 | --- | --- |
@@ -109,10 +111,19 @@ resource-parser = https://raw.githubusercontent.com/zhaolei200/Loon-config/main/
 
 ## Policy group icons
 
-All 16 policy-group icons load from forks under this account, so an upstream deletion does not break them:
+All 17 policy-group icons load from forks under this account, so an upstream deletion does not break them:
 
 - 15 hand-painted icons: `https://raw.githubusercontent.com/zhaolei200/Hand-Painted-icon/...` (fork of Semporia/Hand-Painted-icon)
 - OpenAI icon: `https://raw.githubusercontent.com/zhaolei200/pxy-icon/...` (fork of gfw-list/pxy-icon)
+- Muse icon (added 2026-12-29, hand-painted blue background, white M, transparent outside the black frame): `https://raw.githubusercontent.com/zhaolei200/Hand-Painted-icon/master/AI/Muse.PNG` — note the uppercase `.PNG`; Loon's `img-url` only renders PNG, not SVG.
+
+Icon-set subscription in Loon must point at the fork's list, or newly added icons (such as Muse) never appear:
+
+```text
+https://raw.githubusercontent.com/zhaolei200/Hand-Painted-icon/master/Semporia.json
+```
+
+The fork's `Semporia.json` lists Muse first and points all 380 icon URLs at the fork.
 
 ## Restore notes
 
@@ -122,3 +133,5 @@ Settings verified on 2026-12-28, worth keeping when rebuilding the profile:
 - `DIRECT` sits last in the 全球手动 group, so a stray tap does not send its traffic direct; check the group's selected region after editing the group definition.
 - Taiwan and Singapore latency groups match the others: speed-test URL `http://1.0.0.1`, 60s interval, tolerance 50.
 - The redundant local rule `IP-CIDR,198.18.0.1/16,DIRECT` was removed (covered by `198.18.0.0/15`).
+- Dedicated `Muse` policy group (added 2026-12-29): options 美国时延优选 (default), 日本时延优选, 新加坡时延优选, with the Muse icon above; `Muse.lsr` points at this group, not OpenAI, so Muse traffic can switch region independently.
+- 保留请求记录 (retain request records) is on and packet capture is off, so a future splash-ad or interface problem can be diagnosed from request records without enabling capture.
