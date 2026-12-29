@@ -12,6 +12,7 @@ DOMAIN-SUFFIX,innoads.cn,REJECT
 DOMAIN-SUFFIX,adlog-ztjy.szy.cn,REJECT
 
 [Rewrite]
+request if ${url} ~= /^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.taobao\.wireless\.home\.splash/i then reject(200, " ")
 response if ${url} ~= /^https?:\/\/api\.qeeniao\.com\/nap\/ad/i then response.json.jq(".data={}")
 response if ${url} ~= /^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.alibaba.*mytab/i then response.json.jq(".data.model.children |= map(select(.name | contains(\"营销\") | not))")
 request if ${url} ~= /^https?:\/\/2026.08.29\/c415\/v2.0.648/i then reject(200, " ")
