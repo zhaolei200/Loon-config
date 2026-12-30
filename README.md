@@ -51,9 +51,9 @@ https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/REGION_SPLIT
 
 Mirrored on 2026-12-28. Plugins that were installed through Script Hub conversion were converted locally with Script Hub's Rewrite-Parser and mirrored as ready-to-install files in `plugins/converted/` (upstream sources in `plugins/upstream/`).
 
-Current state (2026-12-29 evening): 15 plugins are installed (bilibiliEx was tried and removed the same evening, from Loon and this repository). The BiliBili ads, 12306 ads and Q-Search plugins were removed from Loon and their mirrored backup files were deleted from this repository on 2026-12-29. The Loon subscription parser still uses Sub-Store's official address, because installing the mirrored copy failed with a 302 resource-download error; the mirrored `Loon-parser.plugin` and its script are kept as backup. The other 14 installed plugins load from this repository.
+Current state (2026-12-30 evening): 15 plugins are installed. The two WeChat plugins were merged into `plugins/converted/WeChat.lpx` （微信合集） and the two Xiaohongshu plugins into `plugins/converted/XiaoHongShu.lpx` （小红书合集） on 2026-12-30, old files deleted. A self-made App Store region-switch plugin `plugins/AppStoreRegion.lpx` (script `plugins/scripts/appstore-region.js`, rewrites X-Apple-Store-Front; region chosen in plugin arguments) was added the same day; keep it disabled when not switching regions. ddgksf2013's BiliBiliAds （哔哩哔哩去广告全面净化） was reinstalled on 2026-12-30 and mirrored as `plugins/converted/BiliBiliAds.lpx`, with its two scripts mirrored as `plugins/scripts/bilibili.ads.js` and `plugins/scripts/bili-response.bundle.js` (BiliUniverse response bundle); Loon loads the mirrored copy, not the Script Hub conversion. bilibiliEx was tried and removed on 2026-12-29, from Loon and this repository, and the 12306 ads and Q-Search plugins remain removed. The Loon subscription parser still uses Sub-Store's official address, because installing the mirrored copy failed with a 302 resource-download error; the mirrored `Loon-parser.plugin` and its script are kept as backup. The other 14 installed plugins load from this repository.
 
-Local patch (2026-12-29): `plugins/converted/StartUpAds.lpx` adds splash-ad blocking the upstream file lacked — JD `api.m.jd.com/client.action?functionId=(start|queryMaterialAdverts)` and Taobao `acs.m.taobao.com/gw/mtop.taobao.wireless.home.splash`, both rejected. JD later moved `functionId` into the POST body, so the plugin also loads `plugins/scripts/jd-splash.js` on `api.m.jd.com/client.action`: it returns an empty response when the body carries `functionId` `start`, `queryMaterialAdverts` or `home_launchConfig`, and lets other requests through. Re-apply these rules and the script hook if the plugin is ever re-converted from upstream. A cached splash may still show once after updating; force-quit and reopen the app to confirm. Loon's 保留请求记录 stays on and packet capture stays off, so a future splash ad can be located from request records.
+Local patch (2026-12-29): `plugins/converted/StartUpAds.lpx` adds splash-ad blocking the upstream file lacked — JD `api.m.jd.com/client.action?functionId=(start|queryMaterialAdverts)` and Taobao `acs.m.taobao.com/gw/mtop.taobao.wireless.home.splash`, both rejected. JD later moved `functionId` into the POST body, so the plugin also loads `plugins/scripts/jd-splash.js` on `api.m.jd.com/client.action`: it returns an empty response when the body carries `functionId` `start`, `startup`, `strategy`, `queryMaterialAdverts` or `home_launchConfig` (`startup` and `strategy` were found in a packet capture on 2026-12-30, after the ad reappeared; the plugin loads the script as `jd-splash.js?v=2` to force Loon past its cached copy), and lets other requests through. Re-apply these rules and the script hook if the plugin is ever re-converted from upstream. A cached splash may still show once after updating; force-quit and reopen the app to confirm. Loon's 保留请求记录 stays on and packet capture stays off, so a future splash ad can be located from request records.
 
 | File | Upstream source |
 | --- | --- |
@@ -72,6 +72,7 @@ Local patch (2026-12-29): `plugins/converted/StartUpAds.lpx` adds splash-ad bloc
 | iRingo.WeatherKit.Rewrite.lpx | https://github.com/NSRingo/WeatherKit/raw/main/modules/iRingo.WeatherKit.Rewrite.lpx |
 | Prevent_DNS_Leaks.lpx | https://kelee.one/Tool/Loon/Lpx/Prevent_DNS_Leaks.lpx |
 | Node_detection_tool.lpx | https://kelee.one/Tool/Loon/Lpx/Node_detection_tool.lpx |
+| BiliBiliAds.conf (via Script Hub, reinstalled 2026-12-30) | ddgksf2013 哔哩哔哩去广告全面净化； mirrored scripts `bilibili.ads.js` and `bili-response.bundle.js` |
 
 ### Use in Loon
 
@@ -81,11 +82,9 @@ Replace the `[Plugin]` section with:
 [Plugin]
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/GoofishAds.lpx, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/hgdj.lpx, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/Applet.lpx, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/XiaoHongShuAds.lpx, enabled=true
+https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/XiaoHongShu.lpx, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/StartUpAds.lpx, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/XiaoHongShuBlockVideo.lpx, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/UnblockURLinWeChat.lpx, enabled=true
+https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/WeChat.lpx, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/ScriptHub.Loon.plugin, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/script-hub.loon.plugin, policy=兜底策略, enabled=true
 https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Loon-parser.plugin, enabled=true
@@ -94,6 +93,8 @@ https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/iRingo.Map
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/iRingo.WeatherKit.Rewrite.lpx, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/Prevent_DNS_Leaks.lpx, policy=兜底策略, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/Node_detection_tool.lpx, enabled=true
+https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/BiliBiliAds.lpx, enabled=true
+https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/AppStoreRegion.lpx, enabled=true
 ```
 
 ## GeoData 镜像
