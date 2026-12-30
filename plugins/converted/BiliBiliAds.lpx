@@ -3,12 +3,12 @@
 #!tag=ddgksf2013
 
 [Rewrite]
-request if ${url} ~= /^https?:\/\/bilibili.2025.04.02/c136/i then reject(200, " ")
+request if ${url} ~= /^https?:\/\/bilibili.2025.04.02\/c136/i then reject(200, " ")
 request if ${url} ~= /^https?:\/\/api\.bilibili\.com\/pgc\/activity\/deliver\/material\/receive/i then reject(200, "{}")
 request if ${url} ~= /^https?:\/\/api\.bilibili\.com\/x\/vip\/ads\/material\/report/i then reject(200, "{}")
-request if ${url} ~= /^https://api.bilibili.com/pgc/season/player/cards/i then reject(200, "{}")
+request if ${url} ~= /^https:\/\/api.bilibili.com\/pgc\/season\/player\/cards/i then reject(200, "{}")
 request if ${url} ~= /^https?:\/\/api\.bilibili\.com\/pgc\/season\/player\/ogv\/cards/i then reject(200, "{}")
-request if ${url} ~= /^https://app.bilibili.com/x/v2/splash/show/i then reject(200, "{}")
+request if ${url} ~= /^https:\/\/app.bilibili.com\/x\/v2\/splash\/show/i then reject(200, "{}")
 request if ${url} ~= /^https?:\/\/manga\.bilibili\.com\/twirp\/comic\.v\d\.Comic\/(Flash|ListFlash|GetActivityTab)/i then reject(200, "{}")
 request if ${url} ~= /^https?:\/\/app\.bilibili\.com\/x\/v\d\/search\/defaultwords/i then reject(200, "{}")
 request if ${url} ~= /^https?:\/\/(app\.bilibili\.com|grpc\.biliapi\.net)\/bilibili\.app\.interface\.v1\.Search\/Default/i then reject(200, " ")
@@ -26,7 +26,7 @@ response if ${url} ~= /^https?:\/\/api\.(bilibili|biliapi)\.(com|net)\/pgc\/page
 response if ${url} ~= /^https?:\/\/app\.bilibili\.com\/x\/resource\/show\/tab/i then script("https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/scripts/bilibili.ads.js") with tag="bilibili_ads", timeout=60, requires_body=true
 response if ${url} ~= /^https?:\/\/app\.bilibili\.com\/x\/v2\/account\/mine/i then script("https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/scripts/bilibili.ads.js") with tag="bilibili_ads", timeout=60, requires_body=true
 response if ${url} ~= /^https?:\/\/app\.bilibili\.com\/x\/resource\/top\/activity/i then script("https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/scripts/bilibili.ads.js") with tag="bilibili_ads", timeout=60, requires_body=true
-response if ${url} ~= /^https://app.bilibili.com/x/v2/search/square/i then script("https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/scripts/bilibili.ads.js") with tag="bilibili_ads", timeout=60, requires_body=true
+response if ${url} ~= /^https:\/\/app.bilibili.com\/x\/v2\/search\/square/i then script("https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/scripts/bilibili.ads.js") with tag="bilibili_ads", timeout=60, requires_body=true
 response if ${url} ~= /^https?:\/\/(grpc\.biliapi\.net|app\.bilibili\.com)\/bilibili\.polymer\.app\.search\.v1\.Search\/SearchAll$/i then script("https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/scripts/bili-response.bundle.js") with tag="bilibili_ads", timeout=60, requires_body=true
 response if ${url} ~= /^https?:\/\/(app\.bilibili\.com|grpc\.biliapi\.net)\/bilibili\.community\.service\.dm\.v1\.DM\/(DmView|DmSegMobile)/i then script("https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/scripts/bili-response.bundle.js") with tag="bilibili_ads", timeout=60, requires_body=true
 response if ${url} ~= /^https:\/\/(grpc\.biliapi\.net|app\.bilibili\.com)\/bilibili\.app\.interface\.v1\.Teenagers\/ModeStatus/i then script("https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/scripts/bili-response.bundle.js") with tag="bilibili_ads", timeout=60, requires_body=true
