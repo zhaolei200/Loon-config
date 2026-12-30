@@ -6,24 +6,24 @@
 
 Exported from Loon's cached rules on 2026-12-28.
 
-| 文件 | 规则数 | 策略 |
-| --- | ---: | --- |
-| **Amazon.lsr** | 204 | Amazon |
-| **BiliBili.lsr** | 127 | China |
-| **Google.lsr** | 711 | Google |
-| **YouTube.lsr** | 193 | YouTube |
-| **PayPal.lsr** | 248 | Paypal |
-| **Twitter.lsr** | 33 | Twitter |
-| **Apple.lsr** | 1865 | China |
-| **Baidu.lsr** | 251 | China |
-| **JingDong.lsr** | 249 | China |
-| **Tencent.lsr** | 2523 | China |
-| **Telegram.lsr** | 40 | Telegram |
-| **12306.lsr** | 15 | China |
-| **AI.lsr** | 239 | OpenAI |
-| **Muse.lsr** | 27 | Muse |
-| **LAN_SPLITTER.lsr** | 9 | China |
-| **REGION_SPLITTER.lsr** | 1 | China |
+| 文件 | 规则数 | 策略 | 一键导入 |
+| --- | ---: | --- | --- |
+| **Amazon.lsr** | 204 | Amazon | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FAmazon.lsr) |
+| **BiliBili.lsr** | 127 | China | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FBiliBili.lsr) |
+| **Google.lsr** | 711 | Google | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FGoogle.lsr) |
+| **YouTube.lsr** | 193 | YouTube | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FYouTube.lsr) |
+| **PayPal.lsr** | 248 | Paypal | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FPayPal.lsr) |
+| **Twitter.lsr** | 33 | Twitter | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FTwitter.lsr) |
+| **Apple.lsr** | 1865 | China | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FApple.lsr) |
+| **Baidu.lsr** | 251 | China | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FBaidu.lsr) |
+| **JingDong.lsr** | 249 | China | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FJingDong.lsr) |
+| **Tencent.lsr** | 2523 | China | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FTencent.lsr) |
+| **Telegram.lsr** | 40 | Telegram | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FTelegram.lsr) |
+| **12306.lsr** | 15 | China | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2F12306.lsr) |
+| **AI.lsr** | 239 | OpenAI | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FAI.lsr) |
+| **Muse.lsr** | 27 | Muse | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FMuse.lsr) |
+| **LAN_SPLITTER.lsr** | 9 | China | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FLAN_SPLITTER.lsr) |
+| **REGION_SPLITTER.lsr** | 1 | China | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FREGION_SPLITTER.lsr) |
 
 ## 📏 远程规则
 
