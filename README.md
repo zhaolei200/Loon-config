@@ -72,32 +72,19 @@ Exported from Loon's cached rules on 2026-12-28.
 | [**Loon-parser.plugin（官方）**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fsub-store-org%2FSub-Store%2Fmaster%2Fconfig%2FLoon-parser.plugin) |
 | [**BiliBiliAds.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fconverted%2FBiliBiliAds.lpx) |
 
-## 🌐 GeoData 镜像
+## 🌐 GeoData 与解析器
 
-- GeoIP 数据库改用上游 Masaiki/GeoIP2-CN 的原始地址（二进制文件无法通过当前工具推送到本仓库）
-- IP-ASN 数据库改用上游 P3TERX/GeoLite.mmdb 的原始地址
-
-[General] 中对应设置：
-
-```ini
-geoip-url = https://raw.githubusercontent.com/Masaiki/GeoIP2-CN/release/Country.mmdb
-ipasn-url = https://github.com/P3TERX/GeoLite.mmdb/releases/latest/download/GeoLite2-ASN.mmdb
-resource-parser = https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/scripts/sub-store-parser.loon.min.js
-```
+| 项目 | 入口 |
+| --- | --- |
+| [**GeoIP 数据库（导入 Loon）**](https://www.nsloon.com/openloon/import?geoip=https%3A%2F%2Fraw.githubusercontent.com%2FMasaiki%2FGeoIP2-CN%2Frelease%2FCountry.mmdb) | Masaiki/GeoIP2-CN |
+| [**订阅解析器（导入 Loon）**](https://www.nsloon.com/openloon/import?parser=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fscripts%2Fsub-store-parser.loon.min.js) | 本仓库镜像 |
+| IP-ASN 数据库 | [P3TERX/GeoLite.mmdb](https://github.com/P3TERX/GeoLite.mmdb/releases/latest/download/GeoLite2-ASN.mmdb)（在 [General] 里填 ipasn-url） |
 
 ## 🎨 策略组图标
 
-All 17 policy-group icons load from forks under this account, so an upstream deletion does not break them:
+17 个策略组图标全部走本账号 fork，上游删库不影响。
 
-- 15 hand-painted icons: `https://raw.githubusercontent.com/zhaolei200/Hand-Painted-icon/...` (fork of Semporia/Hand-Painted-icon)
-- OpenAI icon: `https://raw.githubusercontent.com/zhaolei200/pxy-icon/...` (fork of gfw-list/pxy-icon)
-- Muse icon (added 2026-12-29, hand-painted blue background, white M, transparent outside the black frame): `https://raw.githubusercontent.com/zhaolei200/Hand-Painted-icon/master/AI/Muse.PNG` — note the uppercase `.PNG`; Loon's `img-url` only renders PNG, not SVG.
-
-Icon-set subscription in Loon must point at the fork's list, or newly added icons (such as Muse) never appear:
-
-```text
-https://raw.githubusercontent.com/zhaolei200/Hand-Painted-icon/master/Semporia.json
-```
-
-The fork's `Semporia.json` lists Muse first and points all 380 icon URLs at the fork.
-
+| 项目 | 入口 |
+| --- | --- |
+| [**Hand Painted 图标集（导入 Loon）**](https://www.nsloon.com/openloon/import?iconset=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FHand-Painted-icon%2Fmaster%2FSemporia.json) | fork，含 Muse 图标，共 380 个 |
+| OpenAI 图标 | zhaolei200/pxy-icon fork |
