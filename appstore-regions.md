@@ -4,13 +4,13 @@
 
 | 地区 | 链接 |
 | --- | --- |
-| 美国 | https://apps.apple.com/us/app/id375380948 |
-| 中国 | https://apps.apple.com/cn/app/id375380948 |
-| 日本 | https://apps.apple.com/jp/app/id375380948 |
-| 新加坡 | https://apps.apple.com/sg/app/id375380948 |
-| 英国 | https://apps.apple.com/gb/app/id375380948 |
-| 土耳其 | https://apps.apple.com/tr/app/id375380948 |
-| 香港 | https://apps.apple.com/hk/app/id375380948 |
-| 台湾 | https://apps.apple.com/tw/app/id375380948 |
+| 美国 | https://itunes.apple.com/WebObjects/MZStore.woa/wa/resetAndRedirect?dsf=143441&mt=8&url=/WebObjects/MZStore.woa/wa/viewSoftware?mt=8&id=1108187390&cc=US&urlDesc= |
+| 中国 | https://itunes.apple.com/WebObjects/MZStore.woa/wa/resetAndRedirect?dsf=143465&mt=8&url=/WebObjects/MZStore.woa/wa/viewSoftware?mt=8&id=1108187390&cc=CN&urlDesc= |
+| 日本 | https://itunes.apple.com/WebObjects/MZStore.woa/wa/resetAndRedirect?dsf=143462&mt=8&url=/WebObjects/MZStore.woa/wa/viewSoftware?mt=8&id=1108187390&cc=JP&urlDesc= |
+| 新加坡 | https://itunes.apple.com/WebObjects/MZStore.woa/wa/resetAndRedirect?dsf=143464&mt=8&url=/WebObjects/MZStore.woa/wa/viewSoftware?mt=8&id=1108187390&cc=SG&urlDesc= |
+| 英国 | https://itunes.apple.com/WebObjects/MZStore.woa/wa/resetAndRedirect?dsf=143444&mt=8&url=/WebObjects/MZStore.woa/wa/viewSoftware?mt=8&id=1108187390&cc=GB&urlDesc= |
+| 土耳其 | https://itunes.apple.com/WebObjects/MZStore.woa/wa/resetAndRedirect?dsf=143480&mt=8&url=/WebObjects/MZStore.woa/wa/viewSoftware?mt=8&id=1108187390&cc=TR&urlDesc= |
+| 香港 | https://itunes.apple.com/WebObjects/MZStore.woa/wa/resetAndRedirect?dsf=143463&mt=8&url=/WebObjects/MZStore.woa/wa/viewSoftware?mt=8&id=1108187390&cc=HK&urlDesc= |
+| 台湾 | https://itunes.apple.com/WebObjects/MZStore.woa/wa/resetAndRedirect?dsf=143470&mt=8&url=/WebObjects/MZStore.woa/wa/viewSoftware?mt=8&id=1108187390&cc=TW&urlDesc= |
 
-原理：链接里带地区代码（us/cn/jp...），系统把链接交给 App Store，商店按地区打开页面。不改请求、不 MITM，所以不会无法访问。把 `id375380948` 换成任意应用 ID 即可打开该应用在对应区的页面。
+原理：`resetAndRedirect` 接口带地区标识 `dsf`（商店区 ID），系统把链接交给 App Store 并重置到对应区。不改请求、不 MITM，所以不会无法访问。
