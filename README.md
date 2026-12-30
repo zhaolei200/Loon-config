@@ -89,7 +89,7 @@ https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/
 | [**StartUpAds.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fconverted%2FStartUpAds.lpx) |
 | [**WeChat.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fconverted%2FWeChat.lpx) |
 | [**ScriptHub.Loon.plugin**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FScriptHub.Loon.plugin) |
-| **script-hub.loon.plugin** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fscript-hub.loon.plugin) |
+| [**script-hub.loon.plugin**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fscript-hub.loon.plugin) |
 | [**boxjs.rewrite.loon.plugin**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fboxjs.rewrite.loon.plugin) |
 | [**iRingo.MapKit.Rewrite.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FiRingo.MapKit.Rewrite.lpx) |
 | [**iRingo.WeatherKit.Rewrite.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FiRingo.WeatherKit.Rewrite.lpx) |
