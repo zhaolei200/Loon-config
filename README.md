@@ -81,21 +81,21 @@ https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/
 
 ### 一键导入插件
 
-| 插件 | 入口 |
-| --- | --- |
-| **GoofishAds.lpx** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fconverted%2FGoofishAds.lpx) |
-| **hgdj.lpx** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fhgdj.lpx) |
-| **XiaoHongShu.lpx** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fconverted%2FXiaoHongShu.lpx) |
-| **StartUpAds.lpx** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fconverted%2FStartUpAds.lpx) |
-| **WeChat.lpx** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fconverted%2FWeChat.lpx) |
-| **ScriptHub.Loon.plugin** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FScriptHub.Loon.plugin) |
+| 插件（点名称导入 Loon） |
+| --- |
+| [**GoofishAds.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fconverted%2FGoofishAds.lpx) |
+| [**hgdj.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fhgdj.lpx) |
+| [**XiaoHongShu.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fconverted%2FXiaoHongShu.lpx) |
+| [**StartUpAds.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fconverted%2FStartUpAds.lpx) |
+| [**WeChat.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fconverted%2FWeChat.lpx) |
+| [**ScriptHub.Loon.plugin**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FScriptHub.Loon.plugin) |
 | **script-hub.loon.plugin** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fscript-hub.loon.plugin) |
-| **boxjs.rewrite.loon.plugin** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fboxjs.rewrite.loon.plugin) |
-| **iRingo.MapKit.Rewrite.lpx** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FiRingo.MapKit.Rewrite.lpx) |
-| **iRingo.WeatherKit.Rewrite.lpx** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FiRingo.WeatherKit.Rewrite.lpx) |
-| **Prevent_DNS_Leaks.lpx** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FPrevent_DNS_Leaks.lpx) |
-| **Node_detection_tool.lpx** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FNode_detection_tool.lpx) |
-| **BiliBiliAds.lpx** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fconverted%2FBiliBiliAds.lpx) |
+| [**boxjs.rewrite.loon.plugin**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fboxjs.rewrite.loon.plugin) |
+| [**iRingo.MapKit.Rewrite.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FiRingo.MapKit.Rewrite.lpx) |
+| [**iRingo.WeatherKit.Rewrite.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FiRingo.WeatherKit.Rewrite.lpx) |
+| [**Prevent_DNS_Leaks.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FPrevent_DNS_Leaks.lpx) |
+| [**Node_detection_tool.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FNode_detection_tool.lpx) |
+| [**BiliBiliAds.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fconverted%2FBiliBiliAds.lpx) |
 
 ## 🌐 GeoData 镜像
 
