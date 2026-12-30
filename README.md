@@ -6,48 +6,29 @@
 
 Exported from Loon's cached rules on 2026-12-28.
 
-| 文件 | 规则数 | 策略 | 一键导入 |
-| --- | ---: | --- | --- |
-| **Amazon.lsr** | 204 | Amazon | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FAmazon.lsr) |
-| **BiliBili.lsr** | 127 | China | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FBiliBili.lsr) |
-| **Google.lsr** | 711 | Google | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FGoogle.lsr) |
-| **YouTube.lsr** | 193 | YouTube | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FYouTube.lsr) |
-| **PayPal.lsr** | 248 | Paypal | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FPayPal.lsr) |
-| **Twitter.lsr** | 33 | Twitter | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FTwitter.lsr) |
-| **Apple.lsr** | 1865 | China | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FApple.lsr) |
-| **Baidu.lsr** | 251 | China | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FBaidu.lsr) |
-| **JingDong.lsr** | 249 | China | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FJingDong.lsr) |
-| **Tencent.lsr** | 2523 | China | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FTencent.lsr) |
-| **Telegram.lsr** | 40 | Telegram | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FTelegram.lsr) |
-| **12306.lsr** | 15 | China | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2F12306.lsr) |
-| **AI.lsr** | 239 | OpenAI | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FAI.lsr) |
-| **Muse.lsr** | 27 | Muse | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FMuse.lsr) |
-| **LAN_SPLITTER.lsr** | 9 | China | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FLAN_SPLITTER.lsr) |
-| **REGION_SPLITTER.lsr** | 1 | China | [导入 Loon](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FREGION_SPLITTER.lsr) |
-
 ## 📏 远程规则
 
-在 Loon 里把 `[Remote Rule]` 段替换为：
+点规则名称即可一键导入 Loon。
 
-```ini
-[Remote Rule]
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/Amazon.lsr, policy=Amazon, tag=Amazon.lsr, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/BiliBili.lsr, policy=China, tag=BiliBili.lsr, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/Google.lsr, policy=Google, tag=Google.lsr, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/YouTube.lsr, policy=YouTube, tag=YouTube.lsr, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/PayPal.lsr, policy=Paypal, tag=PayPal.lsr, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/Twitter.lsr, policy=Twitter, tag=Twitter.lsr, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/Apple.lsr, policy=China, tag=Apple.lsr, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/Baidu.lsr, policy=China, tag=Baidu.lsr, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/JingDong.lsr, policy=China, tag=JingDong.lsr, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/Tencent.lsr, policy=China, tag=Tencent.lsr, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/Telegram.lsr, policy=Telegram, tag=Telegram.lsr, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/12306.lsr, policy=China, tag=12306.lsr, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/AI.lsr, policy=OpenAI, tag=AI, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/Muse.lsr, policy=Muse, tag=Muse, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/LAN_SPLITTER.lsr, policy=China, tag=LAN, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/REGION_SPLITTER.lsr, policy=China, tag=CN REGION, enabled=true
-```
+| 规则（点名称导入 Loon） | 规则数 | 策略 |
+| --- | ---: | --- |
+| [**Amazon.lsr**](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FAmazon.lsr) | 204 | Amazon |
+| [**BiliBili.lsr**](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FBiliBili.lsr) | 127 | China |
+| [**Google.lsr**](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FGoogle.lsr) | 711 | Google |
+| [**YouTube.lsr**](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FYouTube.lsr) | 193 | YouTube |
+| [**PayPal.lsr**](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FPayPal.lsr) | 248 | Paypal |
+| [**Twitter.lsr**](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FTwitter.lsr) | 33 | Twitter |
+| [**Apple.lsr**](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FApple.lsr) | 1865 | China |
+| [**Baidu.lsr**](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FBaidu.lsr) | 251 | China |
+| [**JingDong.lsr**](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FJingDong.lsr) | 249 | China |
+| [**Tencent.lsr**](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FTencent.lsr) | 2523 | China |
+| [**Telegram.lsr**](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FTelegram.lsr) | 40 | Telegram |
+| [**12306.lsr**](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2F12306.lsr) | 15 | China |
+| [**AI.lsr**](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FAI.lsr) | 239 | OpenAI |
+| [**Muse.lsr**](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FMuse.lsr) | 27 | Muse |
+| [**LAN_SPLITTER.lsr**](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FLAN_SPLITTER.lsr) | 9 | China |
+| [**REGION_SPLITTER.lsr**](https://www.nsloon.com/openloon/import?rules=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Frules%2FREGION_SPLITTER.lsr) | 1 | China |
+
 
 ## 🧩 插件
 
