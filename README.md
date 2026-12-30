@@ -1,6 +1,6 @@
 # 🎈 Loon 配置镜像 · Loon-config
 
-> 个人 Loon 远程规则与插件镜像。规则内容归原作者所有，
+> 个人 Loon 远程规则与插件镜像，规则内容归原作者所有。
 >
 > 🌍 [App Store 商店换区](https://zhaolei200.github.io/Loon-config/) · 📄 [换区链接表](appstore-regions.md)
 
