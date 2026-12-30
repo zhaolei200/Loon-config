@@ -127,22 +127,3 @@ https://raw.githubusercontent.com/zhaolei200/Hand-Painted-icon/master/Semporia.j
 
 The fork's `Semporia.json` lists Muse first and points all 380 icon URLs at the fork.
 
-## ♻️ 恢复说明
-
-Settings verified on 2026-12-28, worth keeping when rebuilding the profile:
-
-- Both node subscriptions use `skip-cert-verify=false`; refresh each subscription once after changing this to confirm nodes still load.
-- `DIRECT` sits last in the 全球手动 group, so a stray tap does not send its traffic direct; check the group's selected region after editing the group definition.
-- All six latency groups (台湾/香港/日本/新加坡/英国/美国时延优选) match: speed-test URL `http://1.0.0.1`, 60s interval, tolerance 50. The UK group was aligned on 2026-12-29.
-- The redundant local rule `IP-CIDR,198.18.0.1/16,DIRECT` was removed (covered by `198.18.0.0/15`).
-- Dedicated `Muse` policy group (added 2026-12-29): options 香港时延优选, 美国时延优选, 新加坡时延优选 (as currently set in Loon, 2026-12-29), with the Muse icon above; `Muse.lsr` points at this group, not OpenAI, so Muse traffic can switch region independently.
-- 保留请求记录 (retain request records) is on and packet capture is off, so a future splash-ad or interface problem can be diagnosed from request records without enabling capture.
-
-Profile review applied 2026-12-29 evening (the "complete" configuration; verified in Loon that night):
-
-- `OpenAI` group options: 美国时延优选, 日本时延优选, 新加坡时延优选 (fallback regions if US nodes fail).
-- `Telegram` options: 全球手动, 香港时延优选, 日本时延优选, 新加坡时延优选. `YouTube`, `Twitter` and `Google` options: 全球手动, 香港时延优选, 日本时延优选, 美国时延优选.
-- `Amazon` options: 香港时延优选, 日本时延优选, 美国时延优选, `China` last. Selecting `China` manually sends Amazon China (amazon.cn / 海外购) direct; do not remove it as redundant.
-- `dns-server = 223.5.5.5,119.29.29.29` (not `system`), and `disconnect-on-policy-change = true` so switching region drops old connections instead of leaving apps on the old exit.
-- All 34 remote node filters are kept in full, even though only 6 feed the latency groups; completeness is intentional, do not prune them as unused.
-- Intentional, do not "fix": the `China` group has only `DIRECT`, the 19 iOS OTA `REJECT` rules stay, and plugin order stays as-is.
