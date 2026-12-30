@@ -1,6 +1,6 @@
 # 🎈 Loon 配置镜像 · Loon-config
 
-> 个人 Loon 远程规则与插件镜像，上游作者删库也不怕。规则内容归原作者所有，
+> 个人 Loon 远程规则与插件镜像。规则内容归原作者所有，
 >
 > 🌍 [App Store 商店换区](https://zhaolei200.github.io/Loon-config/) · 📄 [换区链接表](appstore-regions.md)
 
@@ -82,7 +82,7 @@ Exported from Loon's cached rules on 2026-12-28.
 
 ## 🎨 策略组图标
 
-17 个策略组图标全部走本账号 fork，上游删库不影响。
+17 个策略组图标全部走本账号 fork。
 
 | 项目 | 入口 |
 | --- | --- |
