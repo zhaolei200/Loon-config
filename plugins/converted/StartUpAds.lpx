@@ -503,7 +503,7 @@ response if ${url} ~= /^https?:\/\/api\.m\.jd\.com\/api\?functionId=delivery_sho
 
 response if ${url} ~= /^https?:\/\/api\.m\.jd\.com\/client\.action\?functionId=(hotWords|hotSearchTerms)/i then script("https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/jd_json.js") with tag="jd_json", timeout=60, requires_body=true
 
-response if ${url} ~= /^https?:\/\/api\.m\.jd\.com\/client\.action/i then script("https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/scripts/jd-splash.js") with tag="jd_splash", timeout=30, requires_body=true
+response if ${url} ~= /^https?:\/\/api\.m\.jd\.com\/client\.action/i then script("https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/scripts/jd-splash.js?v=2") with tag="jd_splash", timeout=30, requires_body=true
 
 response if ${url} ~= /^https?:\/\/api\.m\.jd\.com\/client\.action\?functionId=lite_advertising/i then script("https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/scripts/replace-body.js", "jdLiteAdvertisingVO-%3Eddgksf2013") with tag="replaceBody", timeout=30, requires_body=true
 
