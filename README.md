@@ -95,6 +95,7 @@ https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/
 | [**iRingo.WeatherKit.Rewrite.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FiRingo.WeatherKit.Rewrite.lpx) |
 | [**Prevent_DNS_Leaks.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FPrevent_DNS_Leaks.lpx) |
 | [**Node_detection_tool.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FNode_detection_tool.lpx) |
+| [**Loon-parser.plugin（官方）**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fsub-store-org%2FSub-Store%2Fmaster%2Fconfig%2FLoon-parser.plugin) |
 | [**BiliBiliAds.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fconverted%2FBiliBiliAds.lpx) |
 
 ## 🌐 GeoData 镜像
