@@ -1,6 +1,8 @@
-# Loon remote rule and plugin mirror
+# 🎈 Loon 配置镜像 · Loon-config
 
-Personal mirror of the Loon remote rule subscriptions I use, so my setup keeps working if an upstream source disappears. Rule contents belong to their original authors; each file header records its source URL.
+> 个人 Loon 远程规则与插件镜像，上游作者删库也不怕。规则内容归原作者所有，每个文件头记录了来源地址。
+>
+> 🌍 [App Store 商店换区](https://zhaolei200.github.io/Loon-config/) · 📄 [换区链接表](appstore-regions.md)
 
 Exported from Loon's cached rules on 2026-12-28.
 
