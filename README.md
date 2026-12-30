@@ -98,6 +98,24 @@ https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/Node_detec
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/BiliBiliAds.lpx, enabled=true
 ```
 
+### 一键导入插件
+
+| 插件 | 入口 |
+| --- | --- |
+| **GoofishAds.lpx** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fconverted%2FGoofishAds.lpx) |
+| **hgdj.lpx** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fhgdj.lpx) |
+| **XiaoHongShu.lpx** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fconverted%2FXiaoHongShu.lpx) |
+| **StartUpAds.lpx** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fconverted%2FStartUpAds.lpx) |
+| **WeChat.lpx** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fconverted%2FWeChat.lpx) |
+| **ScriptHub.Loon.plugin** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FScriptHub.Loon.plugin) |
+| **script-hub.loon.plugin** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fscript-hub.loon.plugin) |
+| **boxjs.rewrite.loon.plugin** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fboxjs.rewrite.loon.plugin) |
+| **iRingo.MapKit.Rewrite.lpx** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FiRingo.MapKit.Rewrite.lpx) |
+| **iRingo.WeatherKit.Rewrite.lpx** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FiRingo.WeatherKit.Rewrite.lpx) |
+| **Prevent_DNS_Leaks.lpx** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FPrevent_DNS_Leaks.lpx) |
+| **Node_detection_tool.lpx** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FNode_detection_tool.lpx) |
+| **BiliBiliAds.lpx** | [导入 Loon](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fconverted%2FBiliBiliAds.lpx) |
+
 ## 🌐 GeoData 镜像
 
 - GeoIP 数据库改用上游 Masaiki/GeoIP2-CN 的原始地址（二进制文件无法通过当前工具推送到本仓库）
