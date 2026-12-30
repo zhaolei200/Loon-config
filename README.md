@@ -51,9 +51,9 @@ https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/REGION_SPLIT
 
 Mirrored on 2026-12-28. Plugins that were installed through Script Hub conversion were converted locally with Script Hub's Rewrite-Parser and mirrored as ready-to-install files in `plugins/converted/` (upstream sources in `plugins/upstream/`).
 
-Current state (2026-12-28 evening): 15 plugins are installed. The BiliBili ads, 12306 ads and Q-Search plugins were removed from Loon and their mirrored backup files were deleted from this repository on 2026-12-29. The Loon subscription parser still uses Sub-Store's official address, because installing the mirrored copy failed with a 302 resource-download error; the mirrored `Loon-parser.plugin` and its script are kept as backup. The other 14 installed plugins load from this repository.
+Current state (2026-12-29 evening): 15 plugins are installed (bilibiliEx was tried and removed the same evening, from Loon and this repository). The BiliBili ads, 12306 ads and Q-Search plugins were removed from Loon and their mirrored backup files were deleted from this repository on 2026-12-29. The Loon subscription parser still uses Sub-Store's official address, because installing the mirrored copy failed with a 302 resource-download error; the mirrored `Loon-parser.plugin` and its script are kept as backup. The other 14 installed plugins load from this repository.
 
-Local patch (2026-12-29): `plugins/converted/StartUpAds.lpx` adds splash-ad blocking the upstream file lacked — JD `api.m.jd.com/client.action?functionId=(start|queryMaterialAdverts)` and Taobao `acs.m.taobao.com/gw/mtop.taobao.wireless.home.splash`, both rejected. Re-apply these two rules if the plugin is ever re-converted from upstream. A cached splash may still show once after updating; force-quit and reopen the app to confirm.
+Local patch (2026-12-29): `plugins/converted/StartUpAds.lpx` adds splash-ad blocking the upstream file lacked — JD `api.m.jd.com/client.action?functionId=(start|queryMaterialAdverts)` and Taobao `acs.m.taobao.com/gw/mtop.taobao.wireless.home.splash`, both rejected. JD later moved `functionId` into the POST body, so the plugin also loads `plugins/scripts/jd-splash.js` on `api.m.jd.com/client.action`: it returns an empty response when the body carries `functionId` `start`, `queryMaterialAdverts` or `home_launchConfig`, and lets other requests through. Re-apply these rules and the script hook if the plugin is ever re-converted from upstream. A cached splash may still show once after updating; force-quit and reopen the app to confirm. Loon's 保留请求记录 stays on and packet capture stays off, so a future splash ad can be located from request records.
 
 | File | Upstream source |
 | --- | --- |
@@ -131,7 +131,16 @@ Settings verified on 2026-12-28, worth keeping when rebuilding the profile:
 
 - Both node subscriptions use `skip-cert-verify=false`; refresh each subscription once after changing this to confirm nodes still load.
 - `DIRECT` sits last in the 全球手动 group, so a stray tap does not send its traffic direct; check the group's selected region after editing the group definition.
-- Taiwan and Singapore latency groups match the others: speed-test URL `http://1.0.0.1`, 60s interval, tolerance 50.
+- All six latency groups (台湾/香港/日本/新加坡/英国/美国时延优选) match: speed-test URL `http://1.0.0.1`, 60s interval, tolerance 50. The UK group was aligned on 2026-12-29.
 - The redundant local rule `IP-CIDR,198.18.0.1/16,DIRECT` was removed (covered by `198.18.0.0/15`).
 - Dedicated `Muse` policy group (added 2026-12-29): options 香港时延优选, 美国时延优选, 新加坡时延优选 (as currently set in Loon, 2026-12-29), with the Muse icon above; `Muse.lsr` points at this group, not OpenAI, so Muse traffic can switch region independently.
 - 保留请求记录 (retain request records) is on and packet capture is off, so a future splash-ad or interface problem can be diagnosed from request records without enabling capture.
+
+Profile review applied 2026-12-29 evening (the "complete" configuration; verified in Loon that night):
+
+- `OpenAI` group options: 美国时延优选, 日本时延优选, 新加坡时延优选 (fallback regions if US nodes fail).
+- `Telegram` options: 全球手动, 香港时延优选, 日本时延优选, 新加坡时延优选. `YouTube`, `Twitter` and `Google` options: 全球手动, 香港时延优选, 日本时延优选, 美国时延优选.
+- `Amazon` options: 香港时延优选, 日本时延优选, 美国时延优选, `China` last. Selecting `China` manually sends Amazon China (amazon.cn / 海外购) direct; do not remove it as redundant.
+- `dns-server = 223.5.5.5,119.29.29.29` (not `system`), and `disconnect-on-policy-change = true` so switching region drops old connections instead of leaving apps on the old exit.
+- All 34 remote node filters are kept in full, even though only 6 feed the latency groups; completeness is intentional, do not prune them as unused.
+- Intentional, do not "fix": the `China` group has only `DIRECT`, the 19 iOS OTA `REJECT` rules stay, and plugin order stays as-is.
