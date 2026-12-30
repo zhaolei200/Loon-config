@@ -8,26 +8,26 @@ Exported from Loon's cached rules on 2026-12-28.
 
 | File | Rules | Policy | Upstream source |
 | --- | ---: | --- | --- |
-| Amazon.lsr | 204 | Amazon | https://rule.kelee.one/Loon/Amazon.lsr |
-| BiliBili.lsr | 127 | China | https://rule.kelee.one/Loon/BiliBili.lsr |
-| Google.lsr | 711 | Google | https://rule.kelee.one/Loon/Google.lsr |
-| YouTube.lsr | 193 | YouTube | https://rule.kelee.one/Loon/YouTube.lsr |
-| PayPal.lsr | 248 | Paypal | https://rule.kelee.one/Loon/PayPal.lsr |
-| Twitter.lsr | 33 | Twitter | https://rule.kelee.one/Loon/Twitter.lsr |
-| Apple.lsr | 1865 | China | https://rule.kelee.one/Loon/Apple.lsr |
-| Baidu.lsr | 251 | China | https://rule.kelee.one/Loon/Baidu.lsr |
-| JingDong.lsr | 249 | China | https://rule.kelee.one/Loon/JingDong.lsr |
-| Tencent.lsr | 2523 | China | https://rule.kelee.one/Loon/Tencent.lsr |
-| Telegram.lsr | 40 | Telegram | https://rule.kelee.one/Loon/Telegram.lsr |
-| 12306.lsr | 15 | China | https://rule.kelee.one/Loon/12306.lsr |
-| AI.lsr | 239 | OpenAI | https://kelee.one/Tool/Loon/Lsr/AI.lsr |
-| Muse.lsr | 27 | Muse | split out from AI.lsr; dedicated policy group since 2026-12-29 |
-| LAN_SPLITTER.lsr | 9 | China | https://kelee.one/Tool/Loon/Lsr/LAN_SPLITTER.lsr |
-| REGION_SPLITTER.lsr | 1 | China | https://kelee.one/Tool/Loon/Lsr/REGION_SPLITTER.lsr |
+| **Amazon.lsr** | 204 | Amazon | https://rule.kelee.one/Loon/Amazon.lsr |
+| **BiliBili.lsr** | 127 | China | https://rule.kelee.one/Loon/BiliBili.lsr |
+| **Google.lsr** | 711 | Google | https://rule.kelee.one/Loon/Google.lsr |
+| **YouTube.lsr** | 193 | YouTube | https://rule.kelee.one/Loon/YouTube.lsr |
+| **PayPal.lsr** | 248 | Paypal | https://rule.kelee.one/Loon/PayPal.lsr |
+| **Twitter.lsr** | 33 | Twitter | https://rule.kelee.one/Loon/Twitter.lsr |
+| **Apple.lsr** | 1865 | China | https://rule.kelee.one/Loon/Apple.lsr |
+| **Baidu.lsr** | 251 | China | https://rule.kelee.one/Loon/Baidu.lsr |
+| **JingDong.lsr** | 249 | China | https://rule.kelee.one/Loon/JingDong.lsr |
+| **Tencent.lsr** | 2523 | China | https://rule.kelee.one/Loon/Tencent.lsr |
+| **Telegram.lsr** | 40 | Telegram | https://rule.kelee.one/Loon/Telegram.lsr |
+| **12306.lsr** | 15 | China | https://rule.kelee.one/Loon/12306.lsr |
+| **AI.lsr** | 239 | OpenAI | https://kelee.one/Tool/Loon/Lsr/AI.lsr |
+| **Muse.lsr** | 27 | Muse | split out from AI.lsr; dedicated policy group since 2026-12-29 |
+| **LAN_SPLITTER.lsr** | 9 | China | https://kelee.one/Tool/Loon/Lsr/LAN_SPLITTER.lsr |
+| **REGION_SPLITTER.lsr** | 1 | China | https://kelee.one/Tool/Loon/Lsr/REGION_SPLITTER.lsr |
 
-## Use in Loon
+## 📏 远程规则
 
-Replace the `[Remote Rule]` section with:
+在 Loon 里把 `[Remote Rule]` 段替换为：
 
 ```ini
 [Remote Rule]
@@ -49,7 +49,7 @@ https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/LAN_SPLITTER
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/rules/REGION_SPLITTER.lsr, policy=China, tag=CN REGION, enabled=true
 ```
 
-## Plugins
+## 🧩 插件
 
 Mirrored on 2026-12-28. Plugins that were installed through Script Hub conversion were converted locally with Script Hub's Rewrite-Parser and mirrored as ready-to-install files in `plugins/converted/` (upstream sources in `plugins/upstream/`).
 
@@ -76,9 +76,9 @@ Local patch (2026-12-29): `plugins/converted/StartUpAds.lpx` adds splash-ad bloc
 | Node_detection_tool.lpx | https://kelee.one/Tool/Loon/Lpx/Node_detection_tool.lpx |
 | BiliBiliAds.conf (via Script Hub, reinstalled 2026-12-30) | ddgksf2013 哔哩哔哩去广告全面净化； mirrored scripts `bilibili.ads.js` and `bili-response.bundle.js` |
 
-### Use in Loon
+### 在 Loon 中使用
 
-Replace the `[Plugin]` section with:
+把 `[Plugin]` 段替换为：
 
 ```ini
 [Plugin]
@@ -99,7 +99,7 @@ https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/AppStoreRegion.lpx, enabled=true
 ```
 
-## GeoData 镜像
+## 🌐 GeoData 镜像
 
 - GeoIP 数据库改用上游 Masaiki/GeoIP2-CN 的原始地址（二进制文件无法通过当前工具推送到本仓库）
 - IP-ASN 数据库改用上游 P3TERX/GeoLite.mmdb 的原始地址
@@ -112,7 +112,7 @@ ipasn-url = https://github.com/P3TERX/GeoLite.mmdb/releases/latest/download/GeoL
 resource-parser = https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/scripts/sub-store-parser.loon.min.js
 ```
 
-## Policy group icons
+## 🎨 策略组图标
 
 All 17 policy-group icons load from forks under this account, so an upstream deletion does not break them:
 
@@ -128,7 +128,7 @@ https://raw.githubusercontent.com/zhaolei200/Hand-Painted-icon/master/Semporia.j
 
 The fork's `Semporia.json` lists Muse first and points all 380 icon URLs at the fork.
 
-## Restore notes
+## ♻️ 恢复说明
 
 Settings verified on 2026-12-28, worth keeping when rebuilding the profile:
 
