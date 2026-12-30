@@ -53,28 +53,6 @@ Exported from Loon's cached rules on 2026-12-28.
 | Node_detection_tool.lpx | https://kelee.one/Tool/Loon/Lpx/Node_detection_tool.lpx |
 | BiliBiliAds.conf (via Script Hub, reinstalled 2026-12-30) | ddgksf2013 哔哩哔哩去广告全面净化； mirrored scripts `bilibili.ads.js` and `bili-response.bundle.js` |
 
-### 在 Loon 中使用
-
-把 `[Plugin]` 段替换为：
-
-```ini
-[Plugin]
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/GoofishAds.lpx, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/hgdj.lpx, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/XiaoHongShu.lpx, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/StartUpAds.lpx, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/WeChat.lpx, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/Cuttlefish.loon.plugin, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/script-hub.loon.plugin, policy=兜底策略, enabled=true
-https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Loon-parser.plugin, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/boxjs.rewrite.loon.plugin, policy=兜底策略, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/iRingo.MapKit.Rewrite.lpx, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/iRingo.WeatherKit.Rewrite.lpx, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/Prevent_DNS_Leaks.lpx, policy=兜底策略, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/Node_detection_tool.lpx, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/BiliBiliAds.lpx, enabled=true
-```
-
 ### 一键导入插件
 
 | 插件（点名称导入 Loon） |
