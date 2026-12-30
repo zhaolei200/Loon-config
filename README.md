@@ -1,29 +1,29 @@
 # 🎈 Loon 配置镜像 · Loon-config
 
-> 个人 Loon 远程规则与插件镜像，上游作者删库也不怕。规则内容归原作者所有，每个文件头记录了来源地址。
+> 个人 Loon 远程规则与插件镜像，上游作者删库也不怕。规则内容归原作者所有，
 >
 > 🌍 [App Store 商店换区](https://zhaolei200.github.io/Loon-config/) · 📄 [换区链接表](appstore-regions.md)
 
 Exported from Loon's cached rules on 2026-12-28.
 
-| File | Rules | Policy | Upstream source |
-| --- | ---: | --- | --- |
-| **Amazon.lsr** | 204 | Amazon | https://rule.kelee.one/Loon/Amazon.lsr |
-| **BiliBili.lsr** | 127 | China | https://rule.kelee.one/Loon/BiliBili.lsr |
-| **Google.lsr** | 711 | Google | https://rule.kelee.one/Loon/Google.lsr |
-| **YouTube.lsr** | 193 | YouTube | https://rule.kelee.one/Loon/YouTube.lsr |
-| **PayPal.lsr** | 248 | Paypal | https://rule.kelee.one/Loon/PayPal.lsr |
-| **Twitter.lsr** | 33 | Twitter | https://rule.kelee.one/Loon/Twitter.lsr |
-| **Apple.lsr** | 1865 | China | https://rule.kelee.one/Loon/Apple.lsr |
-| **Baidu.lsr** | 251 | China | https://rule.kelee.one/Loon/Baidu.lsr |
-| **JingDong.lsr** | 249 | China | https://rule.kelee.one/Loon/JingDong.lsr |
-| **Tencent.lsr** | 2523 | China | https://rule.kelee.one/Loon/Tencent.lsr |
-| **Telegram.lsr** | 40 | Telegram | https://rule.kelee.one/Loon/Telegram.lsr |
-| **12306.lsr** | 15 | China | https://rule.kelee.one/Loon/12306.lsr |
-| **AI.lsr** | 239 | OpenAI | https://kelee.one/Tool/Loon/Lsr/AI.lsr |
-| **Muse.lsr** | 27 | Muse | split out from AI.lsr; dedicated policy group since 2026-12-29 |
-| **LAN_SPLITTER.lsr** | 9 | China | https://kelee.one/Tool/Loon/Lsr/LAN_SPLITTER.lsr |
-| **REGION_SPLITTER.lsr** | 1 | China | https://kelee.one/Tool/Loon/Lsr/REGION_SPLITTER.lsr |
+| 文件 | 规则数 | 策略 |
+| --- | ---: | --- |
+| **Amazon.lsr** | 204 | Amazon |
+| **BiliBili.lsr** | 127 | China |
+| **Google.lsr** | 711 | Google |
+| **YouTube.lsr** | 193 | YouTube |
+| **PayPal.lsr** | 248 | Paypal |
+| **Twitter.lsr** | 33 | Twitter |
+| **Apple.lsr** | 1865 | China |
+| **Baidu.lsr** | 251 | China |
+| **JingDong.lsr** | 249 | China |
+| **Tencent.lsr** | 2523 | China |
+| **Telegram.lsr** | 40 | Telegram |
+| **12306.lsr** | 15 | China |
+| **AI.lsr** | 239 | OpenAI |
+| **Muse.lsr** | 27 | Muse |
+| **LAN_SPLITTER.lsr** | 9 | China |
+| **REGION_SPLITTER.lsr** | 1 | China |
 
 ## 📏 远程规则
 
@@ -57,7 +57,7 @@ Current state (2026-12-30 evening): 14 plugins are installed. The two WeChat plu
 
 Local patch (2026-12-29): `plugins/converted/StartUpAds.lpx` adds splash-ad blocking the upstream file lacked — JD `api.m.jd.com/client.action?functionId=(start|queryMaterialAdverts)` and Taobao `acs.m.taobao.com/gw/mtop.taobao.wireless.home.splash`, both rejected. JD later moved `functionId` into the POST body, so the plugin also loads `plugins/scripts/jd-splash.js` on `api.m.jd.com/client.action`: it returns an empty response when the body carries `functionId` `start`, `startup`, `strategy`, `queryMaterialAdverts` or `home_launchConfig` (`startup` and `strategy` were found in a packet capture on 2026-12-30, after the ad reappeared; the plugin loads the script as `jd-splash.js?v=2` to force Loon past its cached copy), and lets other requests through. Re-apply these rules and the script hook if the plugin is ever re-converted from upstream. A cached splash may still show once after updating; force-quit and reopen the app to confirm. Loon's 保留请求记录 stays on and packet capture stays off, so a future splash ad can be located from request records.
 
-| File | Upstream source |
+| 文件 | 说明 |
 | --- | --- |
 | GoofishAds.conf (via Script Hub) | https://raw.githubusercontent.com/ddgksf2013/Rewrite/refs/heads/master/AdBlock/GoofishAds.conf |
 | hgdj.lpx | https://raw.githubusercontent.com/Tartarus2014/Loon-Script/refs/heads/master/Plugin/Block/hgdj.lpx |
