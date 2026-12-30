@@ -47,7 +47,7 @@ Local patch (2026-12-29): `plugins/converted/StartUpAds.lpx` adds splash-ad bloc
 | StartUpAds.conf (via Script Hub) | https://ddgksf2013.top/rewrite/StartUpAds.conf |
 | XiaoHongShuBlockVideo.conf (via Script Hub) | https://ddgksf2013.top/rewrite/XiaoHongShuBlockVideo.conf |
 | UnblockURLinWeChat.conf (via Script Hub) | https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/Function/UnblockURLinWeChat.conf |
-| ScriptHub.Loon.plugin | https://ddgksf2013.top/module/ScriptHub.Loon.plugin |
+| Cuttlefish.loon.plugin | https://ddgksf2013.top/module/Cuttlefish.loon.plugin |
 | script-hub.loon.plugin | https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/modules/script-hub.loon.plugin |
 | Loon-parser.plugin | https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Loon-parser.plugin |
 | boxjs.rewrite.loon.plugin | https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.loon.plugin |
@@ -68,7 +68,7 @@ https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/hgdj.lpx, 
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/XiaoHongShu.lpx, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/StartUpAds.lpx, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/WeChat.lpx, enabled=true
-https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/ScriptHub.Loon.plugin, enabled=true
+https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/Cuttlefish.loon.plugin, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/script-hub.loon.plugin, policy=兜底策略, enabled=true
 https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Loon-parser.plugin, enabled=true
 https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/boxjs.rewrite.loon.plugin, policy=兜底策略, enabled=true
@@ -88,7 +88,7 @@ https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/converted/
 | [**XiaoHongShu.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fconverted%2FXiaoHongShu.lpx) |
 | [**StartUpAds.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fconverted%2FStartUpAds.lpx) |
 | [**WeChat.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fconverted%2FWeChat.lpx) |
-| [**ScriptHub.Loon.plugin**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FScriptHub.Loon.plugin) |
+| [**Cuttlefish.loon.plugin**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FCuttlefish.loon.plugin) |
 | [**script-hub.loon.plugin**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fscript-hub.loon.plugin) |
 | [**boxjs.rewrite.loon.plugin**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2Fboxjs.rewrite.loon.plugin) |
 | [**iRingo.MapKit.Rewrite.lpx**](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaolei200%2FLoon-config%2Fmain%2Fplugins%2FiRingo.MapKit.Rewrite.lpx) |
