@@ -7,7 +7,7 @@
 region = select,"美国","中国","日本","新加坡","英国","土耳其","香港","台湾",type=string,tag=商店地区
 
 [Script]
-request if ${url} ~= /^https?:\/\/[^\/]*\.(apple\.com|mzstatic\.com)\//i then script("https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/scripts/appstore-region.js?v=3", {${region}}) with tag="appstore_region", timeout=30
+request if ${url} ~= /^https?:\/\/[^\/]*\.itunes\.apple\.com\//i then script("https://raw.githubusercontent.com/zhaolei200/Loon-config/main/plugins/scripts/appstore-region.js?v=3", {${region}}) with tag="appstore_region", timeout=30
 
 [MITM]
-hostname = *.apple.com, *.mzstatic.com
+hostname = *.itunes.apple.com
