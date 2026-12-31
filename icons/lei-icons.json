@@ -1,0 +1,23 @@
+{
+  "name": "Lei Icons",
+  "description": "Plugin icons by Lei",
+  "time": "2026-12-31",
+  "icons": [
+    {
+      "name": "闲鱼",
+      "url": "https://raw.githubusercontent.com/zhaolei200/Loon-config/main/icons/%E9%97%B2%E9%B1%BC.PNG"
+    },
+    {
+      "name": "哔哩哔哩",
+      "url": "https://raw.githubusercontent.com/zhaolei200/Loon-config/main/icons/bilibili.PNG"
+    },
+    {
+      "name": "微信",
+      "url": "https://raw.githubusercontent.com/zhaolei200/Loon-config/main/icons/%E5%BE%AE%E4%BF%A1.PNG"
+    },
+    {
+      "name": "小红书",
+      "url": "https://raw.githubusercontent.com/zhaolei200/Loon-config/main/icons/%E5%B0%8F%E7%BA%A2%E4%B9%A6.PNG"
+    }
+  ]
+}
